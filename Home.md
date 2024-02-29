@@ -1,6 +1,6 @@
 En esta wiki vamos a integrar documentación de Monday; con enlaces a los principales videotutoriales
 
-# ¡Bienvenido a la Wiki de Monday!
+# ¡Bienvenido a la Wiki!
 
 Este espacio ha sido creado para documentar información relevante sobre la plataforma electrónica Monday.com, una herramienta poderosa para la gestión de proyectos y flujos de trabajo. A través de esta wiki, podrás encontrar:
 
@@ -15,7 +15,7 @@ Enlaces a recursos útiles:
 
 Videotutoriales, fórmulas para automatizar tareas, ejemplos de tableros y recortes de pantalla que te ayudarán a comprender mejor la plataforma.
 
-## Recomendaciones para usar Monday:
+## Recomendaciones:
 
 Define tus objetivos: 
 
@@ -30,7 +30,7 @@ Aprovecha las automatizaciones:
 
 Monday.com ofrece una gran variedad de automatizaciones que te ayudarán a ahorrar tiempo y esfuerzo. Puedes automatizar tareas repetitivas, enviar notificaciones y crear informes personalizados.
 
-## Beneficios de usar Monday.com:
+## Beneficios:
 
 Mejora la comunicación y la colaboración: 
 
