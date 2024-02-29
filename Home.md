@@ -44,7 +44,7 @@ Mejora la visibilidad y el control:
 
 Monday.com te ofrece una visión general de tus proyectos y te permite controlar el progreso de las tareas.
 
-### Reduce el estrés: 
+Reduce el estrés: 
 
 Monday.com te ayuda a reducir el estrés al eliminar las tareas repetitivas y al organizar tu trabajo de forma eficiente.
 
