@@ -50,4 +50,4 @@ Monday.com te ayuda a reducir el estrés al eliminar las tareas repetitivas y al
 
 ![hh](https://github.com/E2-Consultor/monday/assets/157904435/a9689dad-1762-4ad1-96bd-20c15bec5216)
 
-[Video](<iframe width="560" height="315" src="https://www.youtube.com/embed/RhydZnn7Zqc?si=9d0jzKCMsuR64fcM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/RhydZnn7Zqc?si=9d0jzKCMsuR64fcM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
