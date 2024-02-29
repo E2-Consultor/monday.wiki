@@ -1,0 +1,1 @@
+En esta wiki vamos a integrar documentación de Monday; con enlaces a los principales videotutoriales
